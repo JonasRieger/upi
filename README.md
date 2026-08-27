@@ -14,6 +14,7 @@ Instead, if you wish to refer to a particular interpretation, please cite the fo
 
 or the corresponding working paper
 
+* [Müller, H., Schmidt, T., Schmidt, T., Rieger, J. & Jentsch, C. (2026).](http://dx.doi.org/10.17877/DE290R-26916) When the Whip Comes Down: Updating Our Indicators Capturing Inflation and Uncertainty Perception - a Research Note. *DoCMA Working Paper #15*.
 * [Müller, H., Rieger. J. & Hornig, N. (2022).](http://dx.doi.org/10.17877/DE290R-22780) Vladimir vs. the Virus - a Tale of two Shocks. An Update on our Uncertainty Perception Indicator (UPI) to April 2022 - a Research Note. *DoCMA Working Paper #11*.
 * [Müller, H., Rieger. J. & Hornig, N. (2021).](http://dx.doi.org/10.17877/DE290R-22177) "Riders on the Storm". The Uncertainty Perception Indicator (UPI) in Q1 2021. *DoCMA Working Paper #7*.
 * [Müller, H., Rieger. J. & Hornig, N. (2021).](http://dx.doi.org/10.17877/DE290R-21974) "We’re rolling". Our Uncertainty Perception Indicator (UPI) in Q4 2020: introducing RollingLDA, a new Method for the Measurement of Evolving Economic Narratives. *DoCMA Working Paper #6*.
